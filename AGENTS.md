@@ -21,11 +21,11 @@ Este repositorio es el proyecto de un equipo de estudiantes de Interacción Huma
 - **Código que el equipo entienda:** pequeño, con nombres en español y comentarios en español que expliquen el porqué. Si el cambio es grande, divídelo y explica cada parte.
 - **No borres** nada de `docs/` ni este archivo.
 
-## Skills de diseño (`.claude/skills/`)
+## Skills de diseño (`.agents/skills/`)
 
 - **interface-design:** úsala antes de construir una pantalla que `docs/03-figma.md` no resuelve, o cuando el equipo quiera cambiar una. Parte de la persona de `docs/01-persona.md` y da la razón de cada decisión. No reemplaza al Figma: si propone apartarse de él, aplica la regla del dato.
 - **interface-evaluation:** úsala cuando el equipo pida revisar la app (`prompts/03-revisar.md`) o prepare las pruebas de la semana 15. Reporta problemas con su heurística, gravedad y dónde están; recuerda que es una inspección, no una prueba con usuarios: no la presentes como resultado de pruebas.
-- Si tu herramienta no carga skills, lee el `SKILL.md` y sus `references/` como cualquier otro archivo.
+- Si tu herramienta no carga skills, lee `.agents/skills/<nombre>/SKILL.md` y sus `references/` como cualquier otro archivo. (`.claude/skills/` solo tiene enlaces a esas mismas carpetas, para Claude Code.)
 
 ## Al terminar cada historia
 
