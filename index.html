@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecto HCI</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>Proyecto HCI</h1>
+  </header>
+
+  <main>
+    <!-- Una <section data-pantalla="..."> por pantalla del Figma (docs/03-figma.md).
+         El agente reemplaza estas dos pantallas de muestra con las del proyecto. -->
+    <section data-pantalla="inicio">
+      <h2>La plantilla funciona</h2>
+      <div class="tarjeta">
+        <p>Si ven esta página publicada, GitHub Pages está listo.</p>
+        <p>Siguiente paso: llenen los archivos de la carpeta <code>docs/</code> y pidan al agente la primera historia con <code>prompts/01-arrancar.md</code>.</p>
+      </div>
+      <div class="acciones">
+        <a class="boton principal" href="#/prueba">Probar la navegación</a>
+      </div>
+    </section>
+
+    <section data-pantalla="prueba">
+      <h2>Segunda pantalla</h2>
+      <p>Esta pantalla se abrió con el enlace <code>#/prueba</code>. Así se conectan las pantallas del flujo.</p>
+      <p>Veces que abrieron esta pantalla en este navegador: <strong id="contador">0</strong> (se guarda con <code>js/datos.js</code>).</p>
+      <div class="acciones">
+        <a class="boton" href="#/inicio">Volver</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scripts normales (sin type="module"), para que funcione también con doble clic. -->
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Muestra de cómo guardar un dato: borrar cuando el agente construya la primera historia.
+    window.addEventListener('hashchange', function () {
+      if (location.hash === '#/prueba') {
+        const veces = Datos.leer('visitas', 0) + 1;
+        Datos.guardar('visitas', veces);
+        document.getElementById('contador').textContent = veces;
+      }
+    });
+  </script>
+</body>
+</html>
