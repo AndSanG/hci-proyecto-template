@@ -20,3 +20,12 @@ Revisa la app contra la lista de prompts/03-revisar.md y contra las reglas de
 accesibilidad de AGENTS.md. No cambies nada todavía: dame una tabla con cada
 punto, si cumple, dónde falla (archivo y línea) y cómo lo corregirías.
 ```
+
+## Evaluación heurística (opcional, recomendada antes de la semana 15)
+
+```
+Usa la skill interface-evaluation para evaluar la tarea principal de nuestra app
+(la de docs/00-proyecto.md), pantalla por pantalla. Dame cada problema con su
+heurística de Nielsen, su gravedad (0 a 4) y dónde está, ordenados por gravedad.
+No cambies nada: nosotros decidimos qué corregir y lo agregamos al backlog.
+```

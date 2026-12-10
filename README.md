@@ -24,6 +24,7 @@ Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web d
 | Pruebas con usuarios | [docs/07-pruebas.md](docs/07-pruebas.md) | Semana 15 |
 | Instrucciones para el agente | [AGENTS.md](AGENTS.md) | Ya está escrito: no lo cambien salvo que el docente lo pida |
 | Prompts listos | [prompts/](prompts/) | Para copiar y pegar |
+| Skills de diseño y evaluación heurística | [.claude/skills/](.claude/skills/) | Ya están: el agente las usa al diseñar una pantalla y al revisar |
 | La aplicación | `index.html`, `css/`, `js/` | La construye el agente, la revisan ustedes |
 | Nombre e ícono para instalarla en el celular | `manifest.json` e `img/` | Su Figma (el ícono de la app) |
 
