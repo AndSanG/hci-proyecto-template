@@ -13,6 +13,8 @@ colors:
   success: "#2e7d32"
   error: "#c62828"
   focus: "#1565c0"
+  frame: "#222222"
+  backdrop: "#e6e6e6"
 typography:
   title:
     fontFamily: Arial
@@ -32,6 +34,7 @@ typography:
 rounded:
   sm: 4px
   md: 8px
+  frame: 44px
 spacing:
   xs: 4px
   sm: 8px
@@ -51,6 +54,13 @@ components:
     textColor: "{colors.on-surface}"
     rounded: "{rounded.md}"
     padding: 16px
+  phone-frame:
+    backgroundColor: "{colors.backdrop}"
+    borderColor: "{colors.frame}"
+    rounded: "{rounded.frame}"
+    width: 390px
+    height: 844px
+    border: 12px
 ---
 
 # DESIGN.md
@@ -73,7 +83,12 @@ TODO: qué tipografía usa su Figma y en qué tamaños. Si es de Google Fonts, e
 
 ## Layout
 
-Celular primero (390 px de ancho), una columna. TODO: cómo cambia en escritorio, si cambia.
+Celular primero (390 px de ancho), una columna.
+
+**Vista:** TODO: elijan una y borren la otra.
+
+- `todas`: su Figma tiene versión de computador o la app debe verse bien en los dos. Describan cómo cambia en escritorio.
+- `celular`: su Figma es solo de teléfono. No se diseña versión de escritorio: en el computador la app se ve dentro de un marco de celular (`phone-frame`). Se activa con `data-vista="celular"` en la etiqueta `<html>` de `index.html`.
 
 ## Components
 

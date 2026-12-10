@@ -8,6 +8,7 @@ Primero revisen ustedes con la lista (es la misma de la clase); después pídanl
 - [ ] Los textos y pasos son los del Figma (o el cambio tiene su dato en docs/).
 - [ ] Todo botón tiene texto y lleva a alguna parte.
 - [ ] En el celular se lee y se toca sin hacer zoom.
+- [ ] En el computador del laboratorio también se abre y se usa (con Vista: celular, dentro del marco).
 - [ ] Alguien del equipo explica qué hace cada parte del código.
 - [ ] docs/05-sprints.md y docs/06-ia.md dicen la verdad sobre lo que se hizo.
 - [ ] No queda texto de relleno ni TODO: en la app.
