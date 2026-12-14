@@ -4,8 +4,6 @@ Solo datos propios: los que recogieron ustedes. Escriban siempre "x de n" y cuá
 
 ## Línea base (semana 7)
 
-Las mismas tareas se repiten en la semana 15 con la app, para comparar.
-
 | Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio | Errores | Observación |
 |---|---|---|---|---|---|
 | T1: TODO | TODO | TODO | TODO | TODO | TODO |
